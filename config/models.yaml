@@ -1,0 +1,54 @@
+# Modelkeuze per fase. Profielen worden gebruikt door run_pipeline.py --profile.
+# Prijzen staan in config/pricing.json (snapshot 2026-11-28, USD per token).
+
+provider: openrouter
+base_url: https://openrouter.ai/api/v1
+
+default:
+  translate: google/gemini-3.1-pro-preview
+  revise: anthropic/claude-opus-5.5
+  apply: google/gemini-3.1-pro-preview
+
+# Proefvarianten (zelfde passage, verschillende combinaties)
+profiles:
+  A:   # alles Gemini
+    translate: google/gemini-3.1-pro-preview
+    revise: google/gemini-3.1-pro-preview
+    apply: google/gemini-3.1-pro-preview
+  B:   # alles Opus
+    translate: anthropic/claude-opus-5.5
+    revise: anthropic/claude-opus-5.5
+    apply: anthropic/claude-opus-5.5
+  C:   # cross-model: Gemini vertaalt, Opus reviseert, Flash verwerkt
+    translate: google/gemini-3.1-pro-preview
+    revise: anthropic/claude-opus-5.5
+    apply: google/gemini-3.6-flash
+  D:   # budget: Flash vertaalt, Opus reviseert, Flash verwerkt
+    translate: google/gemini-3.6-flash
+    revise: anthropic/claude-opus-5.5
+    apply: google/gemini-3.6-flash
+
+# Per fase
+temperature: 0.3
+# Kleinere budgetten verlagen de gereserveerde in-flight-ruimte bij OpenRouter
+# en voorkomen 402-fouten; ze zijn ruim boven wat een chunk nodig heeft.
+max_tokens:
+  translate: 6000
+  revise: 4000
+  apply: 6000
+timeout_seconds: 600
+max_retries: 6
+request_delay_seconds: 1.5
+cost_limit_usd: 45
+
+chunk:
+  target_words: 1400
+  max_words: 2000
+
+# Reasoning-modellen (Gemini 3.1 Pro, Opus 5.5) kunnen anders hun hele
+# uitvoerbudget aan verborgen redeneren besteden. Daarom per fase een effort.
+# exclude: true houdt de redeneertekst uit het antwoord (die telt wel mee in tokens).
+reasoning:
+  translate: {effort: minimal, exclude: true}
+  revise: {effort: low, exclude: true}
+  apply: {effort: minimal, exclude: true}

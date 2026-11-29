@@ -1,0 +1,65 @@
+slug: a-rebours
+title_fr: "À rebours"
+title_nl: "Tegen de keer"
+subtitle_nl: ""
+author: "Joris-Karl Huysmans"
+author_sort: "Huysmans, Joris-Karl"
+year: 1884
+language_from: fr
+language_to: nl
+rights_source: "Publiek domein (auteur overleden 1907)"
+
+source:
+  kind: wikisource_epub
+  url: "https://ws-export.wmcloud.org/?lang=fr&format=epub&page=%C3%80_rebours"
+  edition: "G. Crès et Cie, Parijs, 1922"
+  edition_note: "Proefgelezen tekst op Franse Wikisource (kwaliteitslabel 100%). De uitgave van 1922 verdeelt het openingsdeel van hoofdstuk I over een aparte sectie 'Notice' (p. 31-41) en 'Chapitre I' (p. 43 vv.); beide worden hier samengevoegd tot hoofdstuk I, zoals in de oorspronkelijke romanstructuur."
+  retrieved: "2026-11-28"
+
+epigraph:
+  text_fr: "Il faut que je me réjouisse au-dessus du temps…, quoique le monde ait horreur de ma joie, et que sa grossièreté ne sache pas ce que je veux dire."
+  attribution_fr: "Rusbroeck l’admirable"
+  text_nl: "Ik moet mij boven de tijd verheugen…, ook al heeft de wereld een afschrik van mijn vreugde en weet haar grofheid niet wat ik bedoel."
+  attribution_nl: "Ruusbroec de wonderbare"
+  note: "De bron geeft de epigraaf in Franse vertaling; controle van de oorspronkelijke Middelnederlandse formulering is een aparte redactietaak."
+
+sections:
+  - id: preface
+    kind: front
+    files: ["OPS/c1_A_rebours_Preface.xhtml"]
+    title_fr: "Préface écrite vingt ans après le roman"
+    title_nl: "Voorwoord, twintig jaar na de roman"
+  - id: ch01
+    kind: chapter
+    files: ["OPS/c2_A_rebours_Notice.xhtml", "OPS/c3_A_rebours_Chapitre_I.xhtml"]
+    title_fr: "Chapitre I"
+    title_nl: "Hoofdstuk I"
+  - {id: ch02, kind: chapter, files: ["OPS/c4_A_rebours_Chapitre_II.xhtml"], title_fr: "Chapitre II", title_nl: "Hoofdstuk II"}
+  - {id: ch03, kind: chapter, files: ["OPS/c5_A_rebours_Chapitre_III.xhtml"], title_fr: "Chapitre III", title_nl: "Hoofdstuk III"}
+  - {id: ch04, kind: chapter, files: ["OPS/c6_A_rebours_Chapitre_IV.xhtml"], title_fr: "Chapitre IV", title_nl: "Hoofdstuk IV"}
+  - {id: ch05, kind: chapter, files: ["OPS/c7_A_rebours_Chapitre_V.xhtml"], title_fr: "Chapitre V", title_nl: "Hoofdstuk V"}
+  - {id: ch06, kind: chapter, files: ["OPS/c8_A_rebours_Chapitre_VI.xhtml"], title_fr: "Chapitre VI", title_nl: "Hoofdstuk VI"}
+  - {id: ch07, kind: chapter, files: ["OPS/c9_A_rebours_Chapitre_VII.xhtml"], title_fr: "Chapitre VII", title_nl: "Hoofdstuk VII"}
+  - {id: ch08, kind: chapter, files: ["OPS/c10_A_rebours_Chapitre_VIII.xhtml"], title_fr: "Chapitre VIII", title_nl: "Hoofdstuk VIII"}
+  - {id: ch09, kind: chapter, files: ["OPS/c11_A_rebours_Chapitre_IX.xhtml"], title_fr: "Chapitre IX", title_nl: "Hoofdstuk IX"}
+  - {id: ch10, kind: chapter, files: ["OPS/c12_A_rebours_Chapitre_X.xhtml"], title_fr: "Chapitre X", title_nl: "Hoofdstuk X"}
+  - {id: ch11, kind: chapter, files: ["OPS/c13_A_rebours_Chapitre_XI.xhtml"], title_fr: "Chapitre XI", title_nl: "Hoofdstuk XI"}
+  - {id: ch12, kind: chapter, files: ["OPS/c14_A_rebours_Chapitre_XII.xhtml"], title_fr: "Chapitre XII", title_nl: "Hoofdstuk XII"}
+  - {id: ch13, kind: chapter, files: ["OPS/c15_A_rebours_Chapitre_XIII.xhtml"], title_fr: "Chapitre XIII", title_nl: "Hoofdstuk XIII"}
+  - {id: ch14, kind: chapter, files: ["OPS/c16_A_rebours_Chapitre_XIV.xhtml"], title_fr: "Chapitre XIV", title_nl: "Hoofdstuk XIV"}
+  - {id: ch15, kind: chapter, files: ["OPS/c17_A_rebours_Chapitre_XV.xhtml"], title_fr: "Chapitre XV", title_nl: "Hoofdstuk XV"}
+  - {id: ch16, kind: chapter, files: ["OPS/c18_A_rebours_Chapitre_XVI.xhtml"], title_fr: "Chapitre XVI", title_nl: "Hoofdstuk XVI"}
+
+translation:
+  register: "verzorgd, licht literair Nederlands; lange Franse zinnen mogen lang blijven; geen kunstmatige archaïsmen, geen Vlaamse of Engelstalige inkleuring"
+  verse: translate
+  latin: keep
+  book_titles: keep_original
+  names: keep
+  quotes: dutch_curly
+  measurements: keep_original
+  notes: none
+
+output:
+  css: "book.css"
+  cover: true

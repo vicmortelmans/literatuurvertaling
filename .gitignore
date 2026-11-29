@@ -1,0 +1,15 @@
+.env
+logs/
+*.pyc
+__pycache__/
+.DS_Store
+tools/epubcheck-*/
+tools/epubcheck*.zip
+books/*/output/*.epub
+books/*/output/build/
+books/*/output/*-nl-*.md
+books/*/output/report-*.json
+books/*/output/pilot-vergelijk.md
+books/*/source/*.epub
+books/*/work/*.json
+books/*/qa/*.json

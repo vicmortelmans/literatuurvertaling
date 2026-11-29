@@ -1,0 +1,44 @@
+fr_term	nl_term	category	status	note
+Tiens	-	-	drop	uitroep, geen naam
+Tombera	-	-	drop	werkwoordsvorm
+Divinité	-	-	drop	gemeen zelfstandig naamwoord
+Providence	-	-	drop	gemeen zelfstandig naamwoord
+Sauveur	-	-	drop	gemeen zelfstandig naamwoord
+Malin	-	-	drop	gemeen zelfstandig naamwoord
+Précurseur	-	-	drop	gemeen zelfstandig naamwoord
+Paris	Parijs	toponiem	fixed	Nederlandse exoniem
+Londres	Londen	toponiem	fixed	Nederlandse exoniem
+Chine	China	toponiem	fixed	Nederlandse exoniem
+Japon	Japan	toponiem	fixed	Nederlandse exoniem
+Hollande	Holland	toponiem	fixed	Nederlandse exoniem
+Gaule	Gallië	toponiem	fixed	Nederlandse exoniem
+Cologne	Keulen	toponiem	fixed	Nederlandse exoniem
+Babylone	Babylon	toponiem	fixed	Nederlandse exoniem
+Tamise	Theems	toponiem	fixed	Nederlandse exoniem
+Indes	Indië	toponiem	fixed	Nederlandse exoniem
+France	Frankrijk	toponiem	fixed	Nederlandse exoniem
+Vienne	Wenen	toponiem	review	mogelijk Wenen; context controleren
+d’O	d’O	eigennaam	keep	markies d’O; nooit vertalen
+marquis d’O	markies d’O	eigennaam	fixed	
+Île-de-France	Île-de-France	toponiem	keep	 Franse regio; niet vertalen
+des Floressas	des Floressas	eigennaam	keep	deel van de familienaam; niet weglaten
+Floressas	Floressas	eigennaam	keep	
+puberté	puberteit	algemeen	fixed	niet "huwbare leeftijd"
+scrofulose	scrofulose	medisch	keep	
+chlorose	chlorose	medisch	keep	
+Christ	Christus	religie	fixed	 Nederlandse naamvorm
+Notre-Seigneur	Onze Heer	religie	review	buiten werktitels; in <i>Imitation de Notre-Seigneur</i> blijft het Frans
+Vulgate	Vulgaat	religie	fixed	Nederlandse naam van de Latijnse bijbel
+Écritures	Schrift	religie	fixed	
+Proverbes	Proverbes	religie	review	bijbelboek 'Spreuken', maar ook Goya's reeks; context bepaalt
+Orient	Oosten	algemeen	fixed	
+Poë	Poe	eigennaam	fixed	gebruikelijke Nederlandse spelling
+Hændel	Händel	eigennaam	fixed	gebruikelijke Nederlandse spelling
+Rusbrock	Ruusbroec	eigennaam	fixed	Middelnederlandse mysticus
+spleen	spleen	literair	fixed	Baudelairiaanse term; onvertaald
+ennui	ennui	literair	fixed	onvertaald, zoals in de Franse decadente traditie
+fin de siècle	fin de siècle	literair	fixed	onvertaald
+névrose	neurose	medisch	fixed	
+hystérie	hysterie	medisch	fixed	
+dandysme	dandyisme	algemeen	fixed	
+paludisme	malaria	medisch	fixed	

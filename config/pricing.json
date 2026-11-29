@@ -1,0 +1,14 @@
+{
+  "snapshot": "2026-11-28",
+  "currency": "USD",
+  "note": "Prijs per token, zoals opgegeven door OpenRouter op de snapshotdatum. Alleen gebruikt voor het kostenledger; de factuur is leidend.",
+  "models": {
+    "google/gemini-3.1-pro-preview": {"in": 0.000002, "out": 0.000012},
+    "anthropic/claude-opus-5.5": {"in": 0.000004, "out": 0.00002},
+    "anthropic/claude-sonnet-4.6": {"in": 0.000003, "out": 0.000015},
+    "openai/gpt-5.6-terra": {"in": 0.000002, "out": 0.000012},
+    "openai/gpt-5.4": {"in": 0.0000025, "out": 0.000015},
+    "deepseek/deepseek-v4-pro": {"in": 0.00000089, "out": 0.0000015069},
+    "google/gemini-3.6-flash": {"in": 0.00000075, "out": 0.00000375}
+  }
+}

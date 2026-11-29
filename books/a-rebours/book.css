@@ -1,0 +1,71 @@
+/* Tegen de keer — lopende tekst */
+@namespace epub "http://www.idpf.org/2007/ops";
+
+html { font-size: 100%; }
+body {
+  font-family: "EB Garamond", "Georgia", "DejaVu Serif", serif;
+  line-height: 1.5;
+  margin: 0 5%;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  widows: 2;
+  orphans: 2;
+}
+
+h1, h2 {
+  font-weight: normal;
+  text-align: center;
+  line-height: 1.25;
+  margin: 2em 0 1.6em;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+h1 { font-size: 1.6em; letter-spacing: 0.06em; }
+h2 { font-size: 1.25em; }
+
+p {
+  margin: 0;
+  text-indent: 1.4em;
+}
+p.first, h1 + p, h2 + p, .verse + p, hr + p { text-indent: 0; }
+
+i, em { font-style: italic; }
+.sc { font-variant: small-caps; letter-spacing: 0.02em; }
+
+.verse {
+  margin: 1.2em 2em;
+  text-indent: 0;
+  font-size: 0.95em;
+}
+.verse p { text-indent: 0; margin: 0; }
+
+.epigraph {
+  margin: 3em 12% 2em;
+  text-align: left;
+  font-style: italic;
+  text-indent: 0;
+}
+.epigraph .attribution {
+  display: block;
+  margin-top: 0.6em;
+  text-align: right;
+  font-style: normal;
+  font-size: 0.9em;
+}
+
+hr {
+  border: 0;
+  text-align: center;
+  margin: 1.4em 0;
+}
+hr::after { content: "* * *"; letter-spacing: 0.6em; }
+
+.titlepage { text-align: center; margin-top: 18%; }
+.titlepage .author { font-size: 1.1em; letter-spacing: 0.08em; margin-bottom: 3em; }
+.titlepage .title { font-size: 2.4em; line-height: 1.2; margin: 1em 0; }
+.titlepage .subtitle { font-size: 1.1em; font-style: italic; margin-bottom: 4em; }
+.titlepage .imprint { font-size: 0.85em; margin-top: 6em; }
+
+.colophon { font-size: 0.9em; text-align: left; }
+.colophon p { text-indent: 0; margin: 0.6em 0; }

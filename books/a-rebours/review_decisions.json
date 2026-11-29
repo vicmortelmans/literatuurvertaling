@@ -1,0 +1,15 @@
+[
+  {"id": "ch05.023", "decision": "applied", "note": "Stroefheid en 'kronen' verbeterd; zie manual_fixes."},
+  {"id": "ch05.036", "decision": "rejected", "note": "'Fille' is hier bewust grof weergegeven; 'hoer' past bij de toon, 'deerne' is valse archaïserend."},
+  {"id": "ch05.047", "decision": "rejected", "note": "'Tour du Croy' wordt in het Nederlands terecht 'toren van Croy'; 'le Croy' is geen Nederlandse vorm."},
+  {"id": "ch05.052", "decision": "rejected", "note": "'Bartholomeusnachten' is de gangbare Nederlandse historische term; de Franse naam is niet nodig."},
+  {"id": "ch05.059", "decision": "rejected", "note": "De schilder heet Albrecht Dürer; de bron heeft een verschrijving (Albert). De correcte naam blijft staan."},
+  {"id": "ch08.049", "decision": "rejected", "note": "'Grote pokken' is het Nederlandse historische woord voor syfilis; 'Vérole' is Frans."},
+  {"id": "ch09.012", "decision": "applied", "note": "'Onwelzijnden' bestaat niet; vervangen door 'kwalijk gestelden'. De suggestie 'onwelvarenden' was fout."},
+  {"id": "ch11.031", "decision": "rejected", "note": "De bestaande formulering is correct; de voorgestelde herschikking voegt niets toe."},
+  {"id": "ch14.020", "decision": "rejected", "note": "'Zich herinneren' heeft in het Nederlands een lijdend voorwerp; 'herinneringen aan' is pleonastisch."},
+  {"id": "ch14.084", "decision": "rejected", "note": "In een gedicht leest 'verveling' beter dan het onvertaalde 'ennui'; de glossary-regel geldt voor beschouwend proza."},
+  {"id": "ch15.010", "decision": "applied", "note": "De majesteit was weggevallen; hersteld volgens het Frans."},
+  {"id": "ch16.020", "decision": "rejected", "note": "Wij cursiveren werktitels consequent; de bron gebruikt hier Franse guillemets, maar de stijlrichtlijn prevaleert."},
+  {"id": "preface.009", "decision": "applied", "note": "De Traagheid hoort bij de meegesleepte zonden; de Diefstal is een zelfstandig onderwerp."}
+]

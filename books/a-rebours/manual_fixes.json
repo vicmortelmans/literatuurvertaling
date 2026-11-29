@@ -1,0 +1,69 @@
+[
+  {
+    "id": "ch05.023",
+    "old": "zijn wil te hebben willen bevestigen om buiten de eeuwen te blijven, geen herkomst, land of tijdperk vast te leggen",
+    "new": "te hebben willen benadrukken dat hij buiten de eeuwen wilde blijven en geen herkomst, land of tijdperk wilde vastleggen",
+    "reason": "Stroef vertaald-Nederlands; \"affirmer sa volonté\" natuurlijker weergegeven."
+  },
+  {
+    "id": "ch05.023",
+    "old": "door haar te kronen met een onbestemd diadeem",
+    "new": "door haar te tooien met een onbestemd diadeem",
+    "reason": "\"Mitrer\" is een mijter opzetten; \"tooien\" houdt het beeld zuiver."
+  },
+  {
+    "id": "ch09.012",
+    "old": "voor herstellenden en onwelzijnden",
+    "new": "voor herstellenden en kwalijk gestelden",
+    "reason": "\"Onwelzijnden\" bestaat niet; \"kwalijk gestelden\" betekent terecht ongezond/onwel."
+  },
+  {
+    "id": "ch15.010",
+    "old": "en benaderde hij wat de schrale naaktheid betreft de strenge majesteit van het oude gregoriaans.",
+    "new": "en benaderde hij, wat de schrale naaktheid en de strenge majesteit betreft, het oude gregoriaans.",
+    "reason": "Het Frans laat de stijl zowel de naaktheid als de majesteit benaderen; de eerste vertaling verloor de majesteit."
+  },
+  {
+    "id": "preface.009",
+    "old": "dat de Gulzigheid, die de Wellust in haar kielzog meesleept, en de Traagheid, de Diefstal, stof zouden hebben geboden",
+    "new": "dat de Gulzigheid, die de Wellust en de Traagheid in haar kielzog meesleept, en de Diefstal stof zouden hebben geboden",
+    "reason": "In de bron sleept de Gulzigheid zowel de Wellust als de Traagheid mee; de Diefstal is een zelfstandig onderwerp."
+  },
+  {
+    "id": "ch01.001",
+    "old": "atletische soldenaars en norse ruiterknechten",
+    "new": "atletische soldaten en norse huurruiters",
+    "reason": "\"Soldenaars\" bestaat niet; \"soudards\" zijn ruwe soldaten, \"reîtres\" huursoldaten te paard."
+  },
+  {
+    "id": "ch01.068",
+    "old": "een oude kapellessenaar van smeedijzer, een van die eeuwenoude koorlessenaars",
+    "new": "een oude smeedijzeren koorlessenaar, een van die antieke lezenaars",
+    "reason": "\"Kapellessenaar\" is geen Nederlands woord; \"pupitre de chapelle\" en \"lutrin\" zijn koorlessenaars."
+  },
+  {
+    "id": "ch14.106",
+    "old": "opengeslagen op zijn kapellessenaar lagen",
+    "new": "opengeslagen op zijn koorlessenaar lagen",
+    "reason": "Idem: \"pupitre de chapelle\" is een koorlessenaar."
+  },
+  {
+    "id": "ch12.062",
+    "old": "een ervaren hanteerder van de loep",
+    "new": "een bedreven onderzoeker met de loep",
+    "reason": "\"Manieur de loupe\" natuurlijker weergegeven; \"hanteerder\" is geen idiomatisch Nederlands."
+  },
+  {
+    "id": "preface.046",
+    "old": "een hanteerder van originele ideeën was",
+    "new": "iemand was die originele ideeën hanteerde",
+    "reason": "Idem: \"manieur d'idées\" natuurlijker weergegeven."
+  },
+  {
+    "id": "ch08.037",
+    "old": "uit ironie een tooi van almeezecchinen op het voorhoofd van arme drommels leggend",
+    "new": "uit ironie een tooi van zecchinen, als van een almé, op het voorhoofd van arme drommels leggend",
+    "reason": "\"Sequins d'almée\" zijn zecchinen zoals een almé (danseres) ze draagt; het samengestelde \"almeezecchinen\" is verzonnen."
+  }
+]
+
